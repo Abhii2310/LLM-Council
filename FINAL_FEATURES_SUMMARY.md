@@ -3,7 +3,7 @@
 ## ✅ All Features Implemented
 
 ### 1. **Updated Gemini API Key**
-- New API key: `AIzaSyBXJmNFJXcVNrFN_CGxwH-SnUS5sTpgPxg`
+- New API key: `YOUR_GEMINI_API_KEY`
 - Configured in `backend/.env`
 - Note: Current key has quota limitations (will show graceful message)
 
