@@ -88,7 +88,7 @@
 
 2. **Environment Variables**
    ```env
-   GEMINI_API_KEY=AIzaSyCKla_8SJ9k5IavJBCsGlj6L4Tpnf2kmmk
+   GEMINI_API_KEY=YOUR_GEMINI_API_KEY
    GEMINI_ENABLED=true
    ```
 

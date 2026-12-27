@@ -117,7 +117,7 @@ curl -X POST http://localhost:8000/evaluate \
 
 ## 📝 Gemini API Key Information
 
-**Current Key:** `AIzaSyCKla_8SJ9k5IavJBCsGlj6L4Tpnf2kmmk`  
+**Current Key:** `YOUR_GEMINI_API_KEY`  
 **Status:** Quota exceeded  
 **Free Tier Limits:**
 - 15 requests per minute
